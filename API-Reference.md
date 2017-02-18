@@ -1,4 +1,4 @@
-- Money
+- [Money](https://github.com/dleitee/walletjs/wiki/API-Reference#money)
   - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor)
   - [`init`](https://github.com/dleitee/walletjs/wiki/API-Reference#init)
   - [`fromString`](https://github.com/dleitee/walletjs/wiki/API-Reference#fromstring)
@@ -11,28 +11,30 @@
 
 ***
 
+# Money
+
 ## `constructor`
 Create a new Money object with the initial value.
 
 ### Parameters
 
 #### value (required)
-*{number}* 
+`{number}`
 
 The value to put on wallet
 
 #### locale
-*{number} [default=en]* 
+`{number} [default=en]`
 
 The locale for this money
 
 #### currency 
-*{number} [default=USD]* 
+`{number} [default=USD]`
 
 The currency to use in currency formatting.
 
 #### currencyFractionals
-*{number} [default=2]* 
+`{number} [default=2]`
 
 The currency fractionals to use in currency formatting
 
@@ -52,25 +54,24 @@ A `static` method to generate a new Money object with the initial value.
 ### Parameters
 
 #### value (required)
-*{number}* 
+`{number}`
 
 The value to put on wallet
 
 #### locale
-*{number} [default=en]* 
+`{number} [default=en]`
 
 The locale for this money
 
 #### currency 
-*{number} [default=USD]* 
+`{number} [default=USD]`
 
 The currency to use in currency formatting.
 
 #### currencyFractionals
-*{number} [default=2]* 
+`{number} [default=2]`
 
 The currency fractionals to use in currency formatting
-
 
 ```javascript
 import { Money } from 'walletjs'
@@ -87,25 +88,24 @@ A `static` method to generate a new Money object from String.
 ### Parameters
 
 #### value (required)
-*{string}* 
+`{string}`
 
 The value to put on wallet
 
 #### locale
-*{number} [default=en]* 
+`{number} [default=en]`
 
 The locale for this money
 
 #### currency 
-*{number} [default=USD]* 
+`{number} [default=USD]` 
 
 The currency to use in currency formatting.
 
 #### currencyFractionals
-*{number} [default=2]* 
+`{number} [default=2]`
 
 The currency fractionals to use in currency formatting
-
 
 ```javascript
 import { Money } from 'walletjs'
@@ -122,7 +122,7 @@ Adds a value to money entity. Returns a Money.
 ### Parameters
 
 #### value (required)
-*{number}* 
+`{number}`
 
 The value to put on wallet
 
@@ -138,7 +138,7 @@ Subtract a value from money entity. Returns a Money.
 ### Parameters
 
 #### value (required)
-*{number}* 
+`{number}`
 
 The value to remove from wallet
 
@@ -154,7 +154,7 @@ Return a formatted currency of Money
 ### Parameters
 
 #### currencyDisplay
-*{string} [default=symbol]* 
+`{string} [default=symbol]`
 
 How to display the value in currency formatting. Available formats: [symbol, code, name]
 
