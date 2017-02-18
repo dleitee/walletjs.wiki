@@ -1,20 +1,16 @@
 - [Wallet](https://github.com/dleitee/walletjs/wiki/API-Reference#money)
   - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor)
   - [`init`](https://github.com/dleitee/walletjs/wiki/API-Reference#init)
-
   - [`getAmount`](https://github.com/dleitee/walletjs/wiki/API-Reference#getamount)
-
   - [`add`](https://github.com/dleitee/walletjs/wiki/API-Reference#add)
   - [`subtract`](https://github.com/dleitee/walletjs/wiki/API-Reference#subtract)
 
-- [Money](https://github.com/dleitee/walletjs/wiki/API-Reference#money)
+- [Money](https://github.com/dleitee/walletjs/wiki/API-Reference#money-2)
   - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor-1)
   - [`init`](https://github.com/dleitee/walletjs/wiki/API-Reference#init-1)
   - [`fromString`](https://github.com/dleitee/walletjs/wiki/API-Reference#fromstring)
-
   - [`add`](https://github.com/dleitee/walletjs/wiki/API-Reference#add-1)
   - [`subtract`](https://github.com/dleitee/walletjs/wiki/API-Reference#subtract-1)
-
   - [`getValue`](https://github.com/dleitee/walletjs/wiki/API-Reference#getvalue)
   - [`toCurrency`](https://github.com/dleitee/walletjs/wiki/API-Reference#tocurrency)
   - [`toString`](https://github.com/dleitee/walletjs/wiki/API-Reference#tostring)
