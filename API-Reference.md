@@ -1,3 +1,6 @@
+- [Wallet](https://github.com/dleitee/walletjs/wiki/API-Reference#money)
+  - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor)
+
 - [Money](https://github.com/dleitee/walletjs/wiki/API-Reference#money)
   - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor)
   - [`init`](https://github.com/dleitee/walletjs/wiki/API-Reference#init)
@@ -6,10 +9,99 @@
   - [`add`](https://github.com/dleitee/walletjs/wiki/API-Reference#add)
   - [`subtract`](https://github.com/dleitee/walletjs/wiki/API-Reference#subtract)
 
+  - [`getValue`](https://github.com/dleitee/walletjs/wiki/API-Reference#getvalue)
   - [`toCurrency`](https://github.com/dleitee/walletjs/wiki/API-Reference#tocurrency)
   - [`toString`](https://github.com/dleitee/walletjs/wiki/API-Reference#tostring)
 
 ***
+
+# Wallet
+
+## `constructor`
+Create a new Wallet object.
+
+### Parameters
+
+#### amount
+`{Map}`
+
+A `key/value Map` with currency/value
+
+```javascript
+import Wallet from 'walletjs'
+const wallet = new Wallet()
+```
+
+## `init`
+Returns a new Wallet with initial money.
+
+### Parameters
+
+#### arrayOfMoney
+`{Money []}`
+
+An array of money.
+
+```javascript
+import Wallet, { Money } from 'walletjs'
+const money1 = Money.init(100)
+const money2 = Money.init(100)
+const wallet1 = Wallet.init(money1, money2)
+const wallet2 = Wallet.init.apply(this, [money1, money2])
+```
+
+## `getAmount`
+Returns an amount by currency.
+
+### Parameters
+
+#### currency
+`{string}`
+
+A money currency.
+
+```javascript
+import Wallet, { Money } from 'walletjs'
+const money1 = Money.init(100)
+const money2 = Money.init(100)
+const wallet = Wallet.init(money1, money2)
+wallet.getAmount('USD')
+wallet.getAmount(money1.currency)
+```
+
+## `add`
+Return a new Wallet with added Money.
+
+### Parameters
+
+#### money
+`{Money}`
+
+The money that will be added.
+
+```javascript
+import Wallet, { Money } from 'walletjs'
+const money = Money.init(100)
+const wallet = Wallet.init()
+wallet.add(money)
+```
+
+## `subtract`
+Return a new Wallet with subtracted Money.
+
+### Parameters
+
+#### money
+`{Money}`
+
+The money that will be subtracted.
+
+```javascript
+import Wallet, { Money } from 'walletjs'
+const money = Money.init(100)
+const wallet = Wallet.init()
+wallet.subtract(money)
+```
 
 # Money
 
@@ -146,6 +238,15 @@ The value to remove from wallet
 import { Money } from 'walletjs'
 const amount = Money.init(100)
 const newAmount = amount.subtract(100)
+```
+
+## `getValue`
+Return the current value on Money
+
+```javascript
+import { Money } from 'walletjs'
+const amount = Money.init(100)
+console.log(amount.getValue())
 ```
 
 ## `toCurrency`
