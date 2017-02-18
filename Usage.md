@@ -1,6 +1,11 @@
 ```javascript
-import walletjs from 'walletjs'
+import Wallet, { Money } from 'walletjs'
 
-const wallet = walletjs.init(100)
-console.log(wallet.toString()) => '100,00'
-console.log(wallet.currency()) => '$100,00'
+const money = Money.init(100)
+const wallet = Wallet.init(money)
+console.log(wallet.getAmount(money.currency))
+
+const money2 = Money.init(100)
+const newWallet = wallet.add(money2)
+console.log(newWallet.getAmount(money2.currency))
+```
