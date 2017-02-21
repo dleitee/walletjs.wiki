@@ -4,6 +4,7 @@
   - [`getAmount`](https://github.com/dleitee/walletjs/wiki/API-Reference#getamount)
   - [`add`](https://github.com/dleitee/walletjs/wiki/API-Reference#add)
   - [`subtract`](https://github.com/dleitee/walletjs/wiki/API-Reference#subtract)
+  - [`convertCurrency`](https://github.com/dleitee/walletjs/wiki/API-Reference#convertcurrency)
 
 - [Money](https://github.com/dleitee/walletjs/wiki/API-Reference#money-2)
   - [`constructor`](https://github.com/dleitee/walletjs/wiki/API-Reference#constructor-1)
@@ -14,6 +15,7 @@
   - [`multiplyBy`](https://github.com/dleitee/walletjs/wiki/API-Reference#multiplyby)
   - [`divideBy`](https://github.com/dleitee/walletjs/wiki/API-Reference#divideby)
   - [`getValue`](https://github.com/dleitee/walletjs/wiki/API-Reference#getvalue)
+  - [`getLocale`](https://github.com/dleitee/walletjs/wiki/API-Reference#getlocale)
   - [`toCurrency`](https://github.com/dleitee/walletjs/wiki/API-Reference#tocurrency)
   - [`toString`](https://github.com/dleitee/walletjs/wiki/API-Reference#tostring)
 
@@ -105,6 +107,27 @@ import Wallet, { Money } from 'walletjs'
 const money = Money.init(100)
 const wallet = Wallet.init()
 wallet.subtract(money)
+```
+
+## `convertCurrency`
+Return a new Wallet with new currencies.
+
+### Parameters
+
+#### from
+`{currency}`
+
+#### to
+`{currency}`
+
+#### exchangeRate
+`{number}`
+
+```javascript
+import Wallet, { Money } from 'walletjs'
+const money = Money.init(100)
+const wallet = Wallet.init()
+wallet.convertCurrency('USD', 'BRL', 0.39)
 ```
 
 # Money
@@ -283,6 +306,15 @@ Return the current value on Money
 import { Money } from 'walletjs'
 const amount = Money.init(100)
 console.log(amount.getValue())
+```
+
+## `getLocale`
+Return Money locale
+
+```javascript
+import { Money } from 'walletjs'
+const amount = Money.init(100, { locale: 'pt-BR' } )
+console.log(amount.getLocale()) => 'pt-BR'
 ```
 
 ## `toCurrency`
