@@ -11,6 +11,8 @@
   - [`fromString`](https://github.com/dleitee/walletjs/wiki/API-Reference#fromstring)
   - [`add`](https://github.com/dleitee/walletjs/wiki/API-Reference#add-1)
   - [`subtract`](https://github.com/dleitee/walletjs/wiki/API-Reference#subtract-1)
+  - [`multiplyBy`](https://github.com/dleitee/walletjs/wiki/API-Reference#multiplyby)
+  - [`divideBy`](https://github.com/dleitee/walletjs/wiki/API-Reference#divideby)
   - [`getValue`](https://github.com/dleitee/walletjs/wiki/API-Reference#getvalue)
   - [`toCurrency`](https://github.com/dleitee/walletjs/wiki/API-Reference#tocurrency)
   - [`toString`](https://github.com/dleitee/walletjs/wiki/API-Reference#tostring)
@@ -240,6 +242,38 @@ The value to remove from wallet
 import { Money } from 'walletjs'
 const amount = Money.init(100)
 const newAmount = amount.subtract(100)
+```
+
+## `multiplyBy`
+Multiply your money by value. Returns a Money.
+
+### Parameters
+
+#### value (required)
+`{number}`
+
+The value to multiply your money
+
+```javascript
+import { Money } from 'walletjs'
+const amount = Money.init(100)
+const newAmount = amount.multiplyBy(2)
+```
+
+## `divideBy`
+Divide your money by value. Returns a Money.
+
+### Parameters
+
+#### value (required)
+`{number}`
+
+The value to divide your money
+
+```javascript
+import { Money } from 'walletjs'
+const amount = Money.init(100)
+const newAmount = amount.divideBy(2)
 ```
 
 ## `getValue`
